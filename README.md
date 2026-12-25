@@ -69,7 +69,7 @@ cargo run --release
 
 * [x] **`v0.1.0-alpha`** — Procedural forest, shadows, fog, `atmo.dll`, bark textures, bare branches.
 
-* [ ] **`v0.2.0-beta`** — Core survival gameplay loop for **Mushrest**:
+* [ ] **`v1.0.0-beta`** — Core survival gameplay loop for **Mushrest**:
 
   * Mushroom foraging & inventory system
 
