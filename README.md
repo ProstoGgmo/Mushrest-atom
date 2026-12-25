@@ -22,6 +22,8 @@ Any unauthorized copying, redistribution, modification without disclosing source
 
 ## ✨ Key Features (`v0.1.0-alpha`)
 
+[![Devlog](https://img.shields.io/badge/DEVLOG-Read%20Updates-orange?style=for-the-badge)](./DEVLOG.md)
+
 * **Infinite Procedural World:** Seed-based chunk generation (`seed 20261224`) rendering ~900+ trees simultaneously with terrain hills, rocks, and grass.
 
 * **Modular Atmosphere (`atmo.dll`):** Dynamic lighting, variable fog density, exposure control, and sun/ambient color management separated into a dedicated dynamic library.
