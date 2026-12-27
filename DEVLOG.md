@@ -23,8 +23,7 @@ previous days. The codebase is protected under a **3.0 license**.
 - Fixed the `shadow_map` read/write hazard with a dedicated `shadow_pl` layout
   and switched Windows to the DX12 backend to avoid the `amdvlk64.dll` crash
   (`0xc0000005`).
-- Tuned both `atom-wgpu` and `forest.rs` to a warm golden-hour palette inspired
-  by Firewatch.
+- Tuned both `atom-wgpu` and `forest.rs` to a warm golden-hour palette.
 - Added a dedicated Main Menu scene in `atom-wgpu` featuring a cozy pine
   treehouse with flickering emissive windows and lantern under an eternal
   shimmering sunset, plain white Arial Black Bold text (`ATOM`, `PLAY`, `QUIT`)
